@@ -179,7 +179,13 @@ y_pred = logreg.predict(X_test)
 
 print('Logistic Regression accuracy score with all the features: {0:0.4f}'. format(accuracy_score(y_test, y_pred)))
 
+---------------------------------------------------------------------------------------------------------------------
+Logistic Regression accuracy score with all the features: 0.8218
+---------------------------------------------------------------------------------------------------------------------
+
+
 ## Logistic Regression with PCA (Principal Component Analysis)
+
 ### (PCA) is a dimensionality reduction technique that can be used to reduce a larger set of feature variables into a smaller set that still contains most of the variance in the larger set.
 
 ### Import PCA
@@ -220,6 +226,11 @@ y_pred = logreg.predict(X_test)
 
 print('Logistic Regression accuracy score with the first 13 features: {0:0.4f}'. format(accuracy_score(y_test, y_pred)))
 
+-----------------------------------------------------------------------------------------------------------------------
+Logistic Regression accuracy score with the first 13 features: 0.8213
+-----------------------------------------------------------------------------------------------------------------------
+
+
 ### Logistic Regression with first 12 features
 X = df.drop(['income','native.country', 'hours.per.week'], axis=1)
 
@@ -248,6 +259,10 @@ logreg.fit(X_train, y_train)
 y_pred = logreg.predict(X_test)
 
 print('Logistic Regression accuracy score with the first 12 features: {0:0.4f}'. format(accuracy_score(y_test, y_pred)))
+
+------------------------------------------------------------------------------------------------------------------------
+Logistic Regression accuracy score with the first 12 features: 0.8227
+------------------------------------------------------------------------------------------------------------------------
 
 ### Logistic Regression with first 11 features
 X = df.drop(['income','native.country', 'hours.per.week', 'capital.loss'], axis=1)
@@ -278,6 +293,9 @@ y_pred = logreg.predict(X_test)
 
 print('Logistic Regression accuracy score with the first 11 features: {0:0.4f}'. format(accuracy_score(y_test, y_pred)))
 
+-------------------------------------------------------------------------------------------------------------------------
+Logistic Regression accuracy score with the first 11 features: 0.8186
+-------------------------------------------------------------------------------------------------------------------------
 
 
 
