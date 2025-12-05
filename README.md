@@ -5,7 +5,7 @@ This project demonstrates a complete Machine Learning workflow using the Adult C
 
  ## 📂 Dataset Overview
 
-- <a href="">Download dataset Here</a>
+- <a href="https://github.com/mahajanakshay956/Adult-census-Income---Logistic-Regression/blob/main/Adult%20Census%20Income.csv">Download dataset Here</a>
 
 The dataset includes demographic and employment attributes such as:
 
